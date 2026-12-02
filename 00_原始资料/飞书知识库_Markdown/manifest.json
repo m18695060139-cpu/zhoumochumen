@@ -1,0 +1,481 @@
+[
+  {
+    "title": "周末出门·宜昌 社群介绍",
+    "node_token": "OtwmwXAKpi7XUQkaZeBcRjPknfd",
+    "obj_token": "CwAkduv7lo4Yu5xidG8cYpXQnBp",
+    "obj_type": "docx",
+    "parent": "",
+    "trail": [
+      "周末出门·宜昌 社群介绍"
+    ],
+    "path": "周末出门·宜昌 社群介绍.md",
+    "url": "https://my.feishu.cn/docx/CwAkduv7lo4Yu5xidG8cYpXQnBp"
+  },
+  {
+    "title": "社群知识分享",
+    "node_token": "NirHwvy4RiytzEk1a5zczKClnNd",
+    "obj_token": "C2V4dfMSdohfeIx9F6Sc3rWdnwe",
+    "obj_type": "docx",
+    "parent": "",
+    "trail": [
+      "社群知识分享"
+    ],
+    "path": "社群知识分享.md",
+    "url": "https://my.feishu.cn/docx/C2V4dfMSdohfeIx9F6Sc3rWdnwe"
+  },
+  {
+    "title": "WorkBuddy 最值得推荐的实用技能",
+    "node_token": "XImCwzCS1igdeGk34yVc48gZnQf",
+    "obj_token": "YojHdZUNFoM9zsxGhj2cQhDKnrb",
+    "obj_type": "docx",
+    "parent": "NirHwvy4RiytzEk1a5zczKClnNd",
+    "trail": [
+      "社群知识分享",
+      "WorkBuddy 最值得推荐的实用技能"
+    ],
+    "path": "社群知识分享/WorkBuddy 最值得推荐的实用技能.md",
+    "url": "https://my.feishu.cn/docx/YojHdZUNFoM9zsxGhj2cQhDKnrb"
+  },
+  {
+    "title": "Hermes 私人助理完整配置指南",
+    "node_token": "Qkf1wuE6qi7beVk7Hv7cQJGrnsh",
+    "obj_token": "NEkLdis4gosdZcxin5lcb36bnId",
+    "obj_type": "docx",
+    "parent": "NirHwvy4RiytzEk1a5zczKClnNd",
+    "trail": [
+      "社群知识分享",
+      "Hermes 私人助理完整配置指南"
+    ],
+    "path": "社群知识分享/Hermes 私人助理完整配置指南.md",
+    "url": "https://my.feishu.cn/docx/NEkLdis4gosdZcxin5lcb36bnId"
+  },
+  {
+    "title": "播客干货 · AI 时代个人成长知识库",
+    "node_token": "YoGBwvonBioNObkRUzAcZgJqnjc",
+    "obj_token": "DL47dApjVoKLxjx5Z17c02amn7d",
+    "obj_type": "docx",
+    "parent": "NirHwvy4RiytzEk1a5zczKClnNd",
+    "trail": [
+      "社群知识分享",
+      "播客干货 · AI 时代个人成长知识库"
+    ],
+    "path": "社群知识分享/播客干货 · AI 时代个人成长知识库.md",
+    "url": "https://my.feishu.cn/docx/DL47dApjVoKLxjx5Z17c02amn7d"
+  },
+  {
+    "title": "350 种排版 · 分类图鉴",
+    "node_token": "Xqwkw6OD4iBcZlkDIDRcij8unYb",
+    "obj_token": "WNyFdPU0UoP2xpx8f7GcZENCnLc",
+    "obj_type": "docx",
+    "parent": "NirHwvy4RiytzEk1a5zczKClnNd",
+    "trail": [
+      "社群知识分享",
+      "350 种排版 · 分类图鉴"
+    ],
+    "path": "社群知识分享/350 种排版 · 分类图鉴.md",
+    "url": "https://my.feishu.cn/docx/WNyFdPU0UoP2xpx8f7GcZENCnLc"
+  },
+  {
+    "title": "社群自制 · 工具与方法",
+    "node_token": "A1aIw8ulCiTYnKkPcwGcZZfSn1b",
+    "obj_token": "QizLd8zTWoTwAGxtDyRcILYzndd",
+    "obj_type": "docx",
+    "parent": "NirHwvy4RiytzEk1a5zczKClnNd",
+    "trail": [
+      "社群知识分享",
+      "社群自制 · 工具与方法"
+    ],
+    "path": "社群知识分享/社群自制 · 工具与方法.md",
+    "url": "https://my.feishu.cn/docx/QizLd8zTWoTwAGxtDyRcILYzndd"
+  },
+  {
+    "title": "晨钟 · AI 个人晨间简报",
+    "node_token": "BWpBwAk4MieeglkTtqJc3JosnRh",
+    "obj_token": "RQ48d9e9Lofs5ExTbdVcsBbHnle",
+    "obj_type": "docx",
+    "parent": "A1aIw8ulCiTYnKkPcwGcZZfSn1b",
+    "trail": [
+      "社群知识分享",
+      "社群自制 · 工具与方法",
+      "晨钟 · AI 个人晨间简报"
+    ],
+    "path": "社群知识分享/社群自制 · 工具与方法/晨钟 · AI 个人晨间简报.md",
+    "url": "https://my.feishu.cn/docx/RQ48d9e9Lofs5ExTbdVcsBbHnle"
+  },
+  {
+    "title": "活动全流程展示 · AI 研究所第 1 场为例",
+    "node_token": "ESWFwglyci2xtnkxdLCc6Dprnbd",
+    "obj_token": "FLPrdOcUvobpVIxbupRc5JV0n5f",
+    "obj_type": "docx",
+    "parent": "A1aIw8ulCiTYnKkPcwGcZZfSn1b",
+    "trail": [
+      "社群知识分享",
+      "社群自制 · 工具与方法",
+      "活动全流程展示 · AI 研究所第 1 场为例"
+    ],
+    "path": "社群知识分享/社群自制 · 工具与方法/活动全流程展示 · AI 研究所第 1 场为例.md",
+    "url": "https://my.feishu.cn/docx/FLPrdOcUvobpVIxbupRc5JV0n5f"
+  },
+  {
+    "title": "共读 gongdu · AI 陪读 Skill",
+    "node_token": "BKngwX3TJiRNBykuHuSc83Whn8d",
+    "obj_token": "CNVJdfTIvoilOQxjakjcopfSnKg",
+    "obj_type": "docx",
+    "parent": "A1aIw8ulCiTYnKkPcwGcZZfSn1b",
+    "trail": [
+      "社群知识分享",
+      "社群自制 · 工具与方法",
+      "共读 gongdu · AI 陪读 Skill"
+    ],
+    "path": "社群知识分享/社群自制 · 工具与方法/共读 gongdu · AI 陪读 Skill.md",
+    "url": "https://my.feishu.cn/docx/CNVJdfTIvoilOQxjakjcopfSnKg"
+  },
+  {
+    "title": "个人财务AI助手提示词工具包",
+    "node_token": "P1cTw3HEHiS99GkYTjQcDKITnPg",
+    "obj_token": "S8Rdd6gwqo9tNtxHPjwc9kAmnaf",
+    "obj_type": "docx",
+    "parent": "A1aIw8ulCiTYnKkPcwGcZZfSn1b",
+    "trail": [
+      "社群知识分享",
+      "社群自制 · 工具与方法",
+      "个人财务AI助手提示词工具包"
+    ],
+    "path": "社群知识分享/社群自制 · 工具与方法/个人财务AI助手提示词工具包.md",
+    "url": "https://my.feishu.cn/docx/S8Rdd6gwqo9tNtxHPjwc9kAmnaf"
+  },
+  {
+    "title": "天天的个人知识库体系",
+    "node_token": "WZQ4w70Bgi08hLkn5BvcM5fnnWe",
+    "obj_token": "I0H2dFnTKoYQDsxobYjcyuU9ntf",
+    "obj_type": "docx",
+    "parent": "A1aIw8ulCiTYnKkPcwGcZZfSn1b",
+    "trail": [
+      "社群知识分享",
+      "社群自制 · 工具与方法",
+      "天天的个人知识库体系"
+    ],
+    "path": "社群知识分享/社群自制 · 工具与方法/天天的个人知识库体系.md",
+    "url": "https://my.feishu.cn/docx/I0H2dFnTKoYQDsxobYjcyuU9ntf"
+  },
+  {
+    "title": "WorkBuddy 从零开始使用指南",
+    "node_token": "XNbtwwdAIizVHDk1IAmcBx6pnBf",
+    "obj_token": "WVo0dVfO4o0GESxmLRhcWSDpnkc",
+    "obj_type": "docx",
+    "parent": "NirHwvy4RiytzEk1a5zczKClnNd",
+    "trail": [
+      "社群知识分享",
+      "WorkBuddy 从零开始使用指南"
+    ],
+    "path": "社群知识分享/WorkBuddy 从零开始使用指南.md",
+    "url": "https://my.feishu.cn/docx/WVo0dVfO4o0GESxmLRhcWSDpnkc"
+  },
+  {
+    "title": "诗泉 · 中国古诗词 API",
+    "node_token": "MYwJwNLt0in18ukpCUKcIH36nvc",
+    "obj_token": "JJQrdkNH8o91B5xRTrDciKDannY",
+    "obj_type": "docx",
+    "parent": "NirHwvy4RiytzEk1a5zczKClnNd",
+    "trail": [
+      "社群知识分享",
+      "诗泉 · 中国古诗词 API"
+    ],
+    "path": "社群知识分享/诗泉 · 中国古诗词 API.md",
+    "url": "https://my.feishu.cn/docx/JJQrdkNH8o91B5xRTrDciKDannY"
+  },
+  {
+    "title": "火山引擎豆包语音 TTS · 免费接入教程",
+    "node_token": "XRoewbUOJip4xwkpMescCPv5ntg",
+    "obj_token": "UnFTdZ29Co16hqxZmqYcbUkznip",
+    "obj_type": "docx",
+    "parent": "NirHwvy4RiytzEk1a5zczKClnNd",
+    "trail": [
+      "社群知识分享",
+      "火山引擎豆包语音 TTS · 免费接入教程"
+    ],
+    "path": "社群知识分享/火山引擎豆包语音 TTS · 免费接入教程.md",
+    "url": "https://my.feishu.cn/docx/UnFTdZ29Co16hqxZmqYcbUkznip"
+  },
+  {
+    "title": "AI 研究所",
+    "node_token": "Ihs7wZC6gij8RekVPNicvQAjnjh",
+    "obj_token": "XevAdmDOUoddADx8DSlcCmd0n8d",
+    "obj_type": "docx",
+    "parent": "",
+    "trail": [
+      "AI 研究所"
+    ],
+    "path": "AI 研究所.md",
+    "url": "https://my.feishu.cn/docx/XevAdmDOUoddADx8DSlcCmd0n8d"
+  },
+  {
+    "title": "AI 开放麦第二期 · 9月27日",
+    "node_token": "CbxmwOWoQigqH0k7M83c7fAZnIe",
+    "obj_token": "GLNodPEPso4yRHxqs0pc118qnub",
+    "obj_type": "docx",
+    "parent": "Ihs7wZC6gij8RekVPNicvQAjnjh",
+    "trail": [
+      "AI 研究所",
+      "AI 开放麦第二期 · 9月27日"
+    ],
+    "path": "AI 研究所/AI 开放麦第二期 · 9月27日.md",
+    "url": "https://my.feishu.cn/docx/GLNodPEPso4yRHxqs0pc118qnub"
+  },
+  {
+    "title": "开放麦第二期 · 活动精华精选",
+    "node_token": "Xu55wBgFgiLZTtkAp8bcdBdvnOd",
+    "obj_token": "YFryd3Dvcor7jFxvXoEcPIj2nyb",
+    "obj_type": "docx",
+    "parent": "CbxmwOWoQigqH0k7M83c7fAZnIe",
+    "trail": [
+      "AI 研究所",
+      "AI 开放麦第二期 · 9月27日",
+      "开放麦第二期 · 活动精华精选"
+    ],
+    "path": "AI 研究所/AI 开放麦第二期 · 9月27日/开放麦第二期 · 活动精华精选.md",
+    "url": "https://my.feishu.cn/docx/YFryd3Dvcor7jFxvXoEcPIj2nyb"
+  },
+  {
+    "title": "AI 开放麦第一期 · 8月2日",
+    "node_token": "ZKM2w04XeiJx4JkQwficS0mGnXf",
+    "obj_token": "FHuIdq4xdoTk4LxbgulcWWLdnBg",
+    "obj_type": "docx",
+    "parent": "Ihs7wZC6gij8RekVPNicvQAjnjh",
+    "trail": [
+      "AI 研究所",
+      "AI 开放麦第一期 · 8月2日"
+    ],
+    "path": "AI 研究所/AI 开放麦第一期 · 8月2日.md",
+    "url": "https://my.feishu.cn/docx/FHuIdq4xdoTk4LxbgulcWWLdnBg"
+  },
+  {
+    "title": "主题活动",
+    "node_token": "KEj4wxREsiekrCkpQ7ccc48un8e",
+    "obj_token": "PkUOddt6YoZbwMxoBQacy3VLnqg",
+    "obj_type": "docx",
+    "parent": "",
+    "trail": [
+      "主题活动"
+    ],
+    "path": "主题活动.md",
+    "url": "https://my.feishu.cn/docx/PkUOddt6YoZbwMxoBQacy3VLnqg"
+  },
+  {
+    "title": "MBTI 活动 · 10月4日",
+    "node_token": "E9tqwQCFoiKautkgFFac7oxXnIg",
+    "obj_token": "H58wdmriSokD3UxYF8lcv9d2nfg",
+    "obj_type": "docx",
+    "parent": "KEj4wxREsiekrCkpQ7ccc48un8e",
+    "trail": [
+      "主题活动",
+      "MBTI 活动 · 10月4日"
+    ],
+    "path": "主题活动/MBTI 活动 · 10月4日.md",
+    "url": "https://my.feishu.cn/docx/H58wdmriSokD3UxYF8lcv9d2nfg"
+  },
+  {
+    "title": "MBTI 活动 · 工具与资料",
+    "node_token": "J6diwbOGaiTeEmkLo0ccO94knxS",
+    "obj_token": "KjoZdMnqkoPu2cxRxkRcVPX4ndU",
+    "obj_type": "docx",
+    "parent": "E9tqwQCFoiKautkgFFac7oxXnIg",
+    "trail": [
+      "主题活动",
+      "MBTI 活动 · 10月4日",
+      "MBTI 活动 · 工具与资料"
+    ],
+    "path": "主题活动/MBTI 活动 · 10月4日/MBTI 活动 · 工具与资料.md",
+    "url": "https://my.feishu.cn/docx/KjoZdMnqkoPu2cxRxkRcVPX4ndU"
+  },
+  {
+    "title": "《请理解我 II》精读讲解（深度版）",
+    "node_token": "ZbopwgwwYiy9gjkzYt8c0nD1nNe",
+    "obj_token": "O27bdYSNtoHYFkxs5cXcLAIlnye",
+    "obj_type": "docx",
+    "parent": "E9tqwQCFoiKautkgFFac7oxXnIg",
+    "trail": [
+      "主题活动",
+      "MBTI 活动 · 10月4日",
+      "《请理解我 II》精读讲解（深度版）"
+    ],
+    "path": "主题活动/MBTI 活动 · 10月4日/《请理解我 II》精读讲解（深度版）.md",
+    "url": "https://my.feishu.cn/docx/O27bdYSNtoHYFkxs5cXcLAIlnye"
+  },
+  {
+    "title": "填这本「我的使用说明书」",
+    "node_token": "E43GwbrNCiUbhHkeh1zcSoA6nBc",
+    "obj_token": "CU3ldxx5QoK9kzxDRP1cHEXZnXe",
+    "obj_type": "docx",
+    "parent": "E9tqwQCFoiKautkgFFac7oxXnIg",
+    "trail": [
+      "主题活动",
+      "MBTI 活动 · 10月4日",
+      "填这本「我的使用说明书」"
+    ],
+    "path": "主题活动/MBTI 活动 · 10月4日/填这本「我的使用说明书」.md",
+    "url": "https://my.feishu.cn/docx/CU3ldxx5QoK9kzxDRP1cHEXZnXe"
+  },
+  {
+    "title": "天生不同 MBTI 活动流程手册",
+    "node_token": "XQtJwYvNFiv6NrkIHDMc7RZnnAe",
+    "obj_token": "Mo7zdoLCTo3PQ1xIkSUc0TWOnwb",
+    "obj_type": "docx",
+    "parent": "E9tqwQCFoiKautkgFFac7oxXnIg",
+    "trail": [
+      "主题活动",
+      "MBTI 活动 · 10月4日",
+      "天生不同 MBTI 活动流程手册"
+    ],
+    "path": "主题活动/MBTI 活动 · 10月4日/天生不同 MBTI 活动流程手册.md",
+    "url": "https://my.feishu.cn/docx/Mo7zdoLCTo3PQ1xIkSUc0TWOnwb"
+  },
+  {
+    "title": "MBTI 破冰交流 · 活动记录",
+    "node_token": "LyOUwO66cilqPZkXQQecmBEdnHd",
+    "obj_token": "OzIedIjLZohsDExlhdIcy99dnZg",
+    "obj_type": "docx",
+    "parent": "E9tqwQCFoiKautkgFFac7oxXnIg",
+    "trail": [
+      "主题活动",
+      "MBTI 活动 · 10月4日",
+      "MBTI 破冰交流 · 活动记录"
+    ],
+    "path": "主题活动/MBTI 活动 · 10月4日/MBTI 破冰交流 · 活动记录.md",
+    "url": "https://my.feishu.cn/docx/OzIedIjLZohsDExlhdIcy99dnZg"
+  },
+  {
+    "title": "求索系列活动",
+    "node_token": "Ksvjwd0OOi94ixkoSJBcymk0nKe",
+    "obj_token": "ALFKdNDKCo4povxLpqhc5lranSh",
+    "obj_type": "docx",
+    "parent": "KEj4wxREsiekrCkpQ7ccc48un8e",
+    "trail": [
+      "主题活动",
+      "求索系列活动"
+    ],
+    "path": "主题活动/求索系列活动.md",
+    "url": "https://my.feishu.cn/docx/ALFKdNDKCo4povxLpqhc5lranSh"
+  },
+  {
+    "title": "求索Lab第5场 · 8月22日",
+    "node_token": "LlDvwFkmCieBuZkDJKHc0a9rnUd",
+    "obj_token": "TBjBdU9TBo8EVfxtnJtczt3unJd",
+    "obj_type": "docx",
+    "parent": "Ksvjwd0OOi94ixkoSJBcymk0nKe",
+    "trail": [
+      "主题活动",
+      "求索系列活动",
+      "求索Lab第5场 · 8月22日"
+    ],
+    "path": "主题活动/求索系列活动/求索Lab第5场 · 8月22日.md",
+    "url": "https://my.feishu.cn/docx/TBjBdU9TBo8EVfxtnJtczt3unJd"
+  },
+  {
+    "title": "求索Lab第4场 · 7月11日",
+    "node_token": "T11Lw0DvKitNuUkKf4RcnjoCnLe",
+    "obj_token": "ID5kdsfWkofu72xlo8Icnf0Ano7",
+    "obj_type": "docx",
+    "parent": "Ksvjwd0OOi94ixkoSJBcymk0nKe",
+    "trail": [
+      "主题活动",
+      "求索系列活动",
+      "求索Lab第4场 · 7月11日"
+    ],
+    "path": "主题活动/求索系列活动/求索Lab第4场 · 7月11日.md",
+    "url": "https://my.feishu.cn/docx/ID5kdsfWkofu72xlo8Icnf0Ano7"
+  },
+  {
+    "title": "求索Lab第2场 · 完整活动表",
+    "node_token": "Yax1wWKWGieRUzkVTIwcYkK8nCb",
+    "obj_token": "HFnedBEk8ozcrFxMqVpcTknanmb",
+    "obj_type": "docx",
+    "parent": "Ksvjwd0OOi94ixkoSJBcymk0nKe",
+    "trail": [
+      "主题活动",
+      "求索系列活动",
+      "求索Lab第2场 · 完整活动表"
+    ],
+    "path": "主题活动/求索系列活动/求索Lab第2场 · 完整活动表.md",
+    "url": "https://my.feishu.cn/docx/HFnedBEk8ozcrFxMqVpcTknanmb"
+  },
+  {
+    "title": "求索Lab第3场 · 6月21日",
+    "node_token": "PcCqwd7Pki1VsrkLeJ4cjinVntb",
+    "obj_token": "QwcYdrN6XoHUgcxPCepcfmUPnIg",
+    "obj_type": "docx",
+    "parent": "Ksvjwd0OOi94ixkoSJBcymk0nKe",
+    "trail": [
+      "主题活动",
+      "求索系列活动",
+      "求索Lab第3场 · 6月21日"
+    ],
+    "path": "主题活动/求索系列活动/求索Lab第3场 · 6月21日.md",
+    "url": "https://my.feishu.cn/docx/QwcYdrN6XoHUgcxPCepcfmUPnIg"
+  },
+  {
+    "title": "《斯坦福大学人生设计课》核心工具手册",
+    "node_token": "JByawNCBdiCc6vk4xWmcHXvTnjd",
+    "obj_token": "FCWUdtvvHobae1xIai0cMcUfnih",
+    "obj_type": "docx",
+    "parent": "Ksvjwd0OOi94ixkoSJBcymk0nKe",
+    "trail": [
+      "主题活动",
+      "求索系列活动",
+      "《斯坦福大学人生设计课》核心工具手册"
+    ],
+    "path": "主题活动/求索系列活动/《斯坦福大学人生设计课》核心工具手册.md",
+    "url": "https://my.feishu.cn/docx/FCWUdtvvHobae1xIai0cMcUfnih"
+  },
+  {
+    "title": "求索Lab第4场 · 活动金句",
+    "node_token": "Bygvw2Rulid5i4kSIjzcl531nRg",
+    "obj_token": "MMUtdd98zo8shjxXRTRcOazhnKe",
+    "obj_type": "docx",
+    "parent": "Ksvjwd0OOi94ixkoSJBcymk0nKe",
+    "trail": [
+      "主题活动",
+      "求索系列活动",
+      "求索Lab第4场 · 活动金句"
+    ],
+    "path": "主题活动/求索系列活动/求索Lab第4场 · 活动金句.md",
+    "url": "https://my.feishu.cn/docx/MMUtdd98zo8shjxXRTRcOazhnKe"
+  },
+  {
+    "title": "活动相册",
+    "node_token": "LdTtwovJMiXEo6kCyyKc1bkvnfc",
+    "obj_token": "B2IsdZMoGo50WNxWkj2cRmexnvd",
+    "obj_type": "docx",
+    "parent": "",
+    "trail": [
+      "活动相册"
+    ],
+    "path": "活动相册.md",
+    "url": "https://my.feishu.cn/docx/B2IsdZMoGo50WNxWkj2cRmexnvd"
+  },
+  {
+    "title": "精彩瞬间",
+    "node_token": "AnpkwfG06iiHXHkjEIyc4bbXnhh",
+    "obj_token": "VbWqdQjOLoxDAlxwzpBcLJZ9ngg",
+    "obj_type": "docx",
+    "parent": "LdTtwovJMiXEo6kCyyKc1bkvnfc",
+    "trail": [
+      "活动相册",
+      "精彩瞬间"
+    ],
+    "path": "活动相册/精彩瞬间.md",
+    "url": "https://my.feishu.cn/docx/VbWqdQjOLoxDAlxwzpBcLJZ9ngg"
+  },
+  {
+    "title": "知识库维护台帐",
+    "node_token": "O5L4wOORwiCah9koZ6Hc3b1Znth",
+    "obj_token": "EwbxdMt8bo4AYTxV14hcxBGAnRe",
+    "obj_type": "docx",
+    "parent": "",
+    "trail": [
+      "知识库维护台帐"
+    ],
+    "path": "知识库维护台帐.md",
+    "url": "https://my.feishu.cn/docx/EwbxdMt8bo4AYTxV14hcxBGAnRe"
+  }
+]
